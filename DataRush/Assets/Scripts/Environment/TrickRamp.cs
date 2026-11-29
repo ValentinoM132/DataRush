@@ -35,6 +35,7 @@ public class TrickRamp : MonoBehaviour
             // Pause Blaster and Invuln powerups on jump since they don't do anything and it would feel bad to get these and have them be wasted immediately
             GameManager.Instance.PauseBlaster();
             GameManager.Instance.PauseInvuln();
+            GameManager.Instance.pauseTrash();
             StartCoroutine(TrickingRoutine());
         }
     }
@@ -89,6 +90,7 @@ public class TrickRamp : MonoBehaviour
             TrickingPlayer.transform.parent.GetComponent<RealPlayerController>().canMove = true;
             GameManager.Instance.UnpauseBlaster();
             GameManager.Instance.UnpauseInvuln();
+            GameManager.Instance.unpauseTrash();
 
 
         }

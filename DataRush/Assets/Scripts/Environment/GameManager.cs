@@ -2,6 +2,7 @@ using System.Collections;
 using TMPro;
 using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
@@ -221,7 +222,20 @@ public class GameManager : MonoBehaviour
         durationBarFills[2].fillAmount = blasterPowerupDuration;
         durationBars[1].SetActive(true);
     }
-
+    public void pauseTrash() // used to pause the powerups when the player is tricking so they don't just get wasted mid jump
+    {
+        if (GameObject.FindGameObjectWithTag("trash") != null)
+        {
+            GameObject.FindGameObjectWithTag("trash").GetComponent<NavMeshAgent>().speed = 0;
+        }
+    }
+    public void unpauseTrash()
+    {
+        if (GameObject.FindGameObjectWithTag("trash") != null)
+        {
+            GameObject.FindGameObjectWithTag("trash").GetComponent<NavMeshAgent>().speed = 10;
+        }
+    }
     public void PauseBlaster() // used to pause this powerup, mostly for the ramps so you don't just shoot wildly mid jump
     {
         if (blasterPowerupActive && blaster != null && durationBars[1] != null)

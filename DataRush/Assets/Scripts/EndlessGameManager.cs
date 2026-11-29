@@ -9,6 +9,12 @@ public class EndlessGameManager : MonoBehaviour
     public GameObject endPoint;
 
     [SerializeField] private NavMeshSurface surface;
+    public static EndlessGameManager Instance { get; private set; }
+
+    void Awake()
+    {
+        Instance = this;
+    }
 
     // Call this whenever your level geometry changes
     public void RebuildNavMesh()
@@ -32,23 +38,37 @@ public class EndlessGameManager : MonoBehaviour
             endPoint.transform.LookAt(nextConnection.transform.position);
         }
         RebuildNavMesh();
-        StartCoroutine(GenerateLevel());
+        StartCoroutine(generateLevelTimer());
     }
 
-    public IEnumerator GenerateLevel()
+    public IEnumerator FloatingPointReset()
     {
         while (true)
         {
-            GameObject nextPrefab = Instantiate(Prefabs[Random.Range(0, Prefabs.Length)], nextConnection.transform.position, Quaternion.identity);
-            nextPrefab.transform.rotation = nextConnection.transform.rotation;
-            nextPrefab.transform.Find("Start").position = nextConnection.transform.position;
-            nextPrefab.transform.parent = nextConnection.transform.parent.parent;
-            nextConnection = nextPrefab.transform.Find("End").gameObject;
+            yield return new WaitForSeconds(1f);
             endPoint.transform.position = nextConnection.transform.position;
-            endPoint.transform.rotation = nextConnection.transform.rotation;
-            RebuildNavMesh();
-            yield return new WaitForSeconds(5f); // Wait for 5 seconds before generating the next level piece
+            endPoint.transform.LookAt(nextConnection.transform.position);
         }
+    }
+    public IEnumerator generateLevelTimer()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(4f);
+            GenerateLevel();
+        }
+    }
+    public  void GenerateLevel()
+    {
+        GameObject nextPrefab = Instantiate(Prefabs[Random.Range(0, Prefabs.Length)], nextConnection.transform.position, Quaternion.identity);
+        nextPrefab.transform.rotation = nextConnection.transform.rotation;
+        GameObject start = nextPrefab.transform.Find("Start").gameObject;
+        start.transform.position = nextConnection.transform.position;
+        nextPrefab.transform.parent = nextConnection.transform.parent.parent;
+        nextConnection = start.transform.Find("End").gameObject;
+        endPoint.transform.position = nextConnection.transform.position;
+        endPoint.transform.LookAt(nextConnection.transform.position);
+        RebuildNavMesh();  
     }
     // Update is called once per frame
     void Update()

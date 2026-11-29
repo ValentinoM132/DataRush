@@ -16,6 +16,7 @@ TagManager:
   - DamageAura
   - Gold
   - Shielded
+  - trash
   layers:
   - Default
   - TransparentFX

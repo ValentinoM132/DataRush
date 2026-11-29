@@ -45,6 +45,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Speed: 0.8
+    - _XRMotionVectorsPass: 1
     m_Colors:
     - _Color: {r: 1, g: 0.8691972, b: 0, a: 1}
   m_BuildTextureStacks: []
