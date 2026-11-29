@@ -238,6 +238,8 @@ MonoBehaviour:
   - {fileID: 2148548536312499289, guid: ade806b8cdcae9b47b1bfcec752be2d1, type: 3}
   - {fileID: 2317042898186534927, guid: 4bc85415603f3814da38f92fe21003d5, type: 3}
   endPoint: {fileID: 1311542321}
+  player: {fileID: 1021081842}
+  threshold: 100
   surface: {fileID: 87062423}
 --- !u!4 &317874029
 Transform:
@@ -3205,6 +3207,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   threshold: 500
+  trash: {fileID: 0}
 --- !u!1 &1031308498
 GameObject:
   m_ObjectHideFlags: 0
@@ -3638,6 +3641,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3283b4f4363a141479e6dde5de7bbea4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TestDebuggingScript
+--- !u!1 &1346430854 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5363826297345740115, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+  m_PrefabInstance: {fileID: 1407292799}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1397967869
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3959,6 +3967,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3132967174773769251, guid: a5632f85b0b72e84189406cfc048596d, type: 3}
+      propertyPath: Shield
+      value: 
+      objectReference: {fileID: 1346430854}
     - target: {fileID: 3178753575960258974, guid: a5632f85b0b72e84189406cfc048596d, type: 3}
       propertyPath: m_Name
       value: GameManager 1

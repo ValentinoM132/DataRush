@@ -1,11 +1,12 @@
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.SceneManagement;
 
 
 public class FloatingOrigin : MonoBehaviour
 {
-    [Tooltip("Distance from (0,0,0) before shifting the world.")]
     public float threshold = 2000f;
+    public GameObject trash;
 
     // Tracks total world offset using double precision
     public Vector3d WorldOffset { get; private set; }
@@ -35,6 +36,7 @@ public class FloatingOrigin : MonoBehaviour
             {
                 rootObj.transform.position -= offset;
             }
+            trash.GetComponent<PlayerController>().agent.Warp(trash.transform.position -= offset);
         }
 
         // Accumulate true position if needed
