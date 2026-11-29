@@ -7,7 +7,8 @@ public class EndlessGameManager : MonoBehaviour
     public GameObject nextConnection;
     public GameObject[] Prefabs;
     public GameObject endPoint;
-
+    public GameObject player;
+    public float threshold = 100f;
     [SerializeField] private NavMeshSurface surface;
     public static EndlessGameManager Instance { get; private set; }
 
@@ -73,6 +74,11 @@ public class EndlessGameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if((player.transform.position - endPoint.transform.position).magnitude < threshold )
+        {
+            GenerateLevel();
+            GenerateLevel();
+            GenerateLevel();
+        }
     }
 }
