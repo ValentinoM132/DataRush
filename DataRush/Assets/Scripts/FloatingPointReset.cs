@@ -26,6 +26,7 @@ public class FloatingOrigin : MonoBehaviour
 
     private void ShiftWorld(Vector3 offset)
     {
+        Debug.Log("Shifting");
         // Shift all root objects in loaded scenes
         for (int i = 0; i < SceneManager.sceneCount; i++)
         {
@@ -36,9 +37,11 @@ public class FloatingOrigin : MonoBehaviour
             {
                 rootObj.transform.position -= offset;
             }
-            trash.GetComponent<PlayerController>().agent.Warp(trash.transform.position -= offset);
         }
 
+        trash.gameObject.GetComponent<PlayerController>().agent.Warp(trash.gameObject.transform.position = gameObject.transform.position - (gameObject.transform.forward * 50));
+        
+        
         // Accumulate true position if needed
         WorldOffset += new Vector3d(offset);
 

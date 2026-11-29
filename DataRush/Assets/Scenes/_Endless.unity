@@ -3206,7 +3206,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9602294eac8f3b446b27a6e95b71b47c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  threshold: 500
+  threshold: 1000
   trash: {fileID: 1820527518}
 --- !u!1 &1031308498
 GameObject:
