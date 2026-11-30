@@ -62,6 +62,7 @@ public class EndlessGameManager : MonoBehaviour
     public  void GenerateLevel()
     {
         GameObject nextPrefab = Instantiate(Prefabs[Random.Range(0, Prefabs.Length)], nextConnection.transform.position, Quaternion.identity);
+        
         nextPrefab.transform.rotation = nextConnection.transform.rotation;
         GameObject start = nextPrefab.transform.Find("Start").gameObject;
         start.transform.position = nextConnection.transform.position;
@@ -76,6 +77,7 @@ public class EndlessGameManager : MonoBehaviour
     {
         if((player.transform.position - endPoint.transform.position).magnitude < threshold )
         {
+            Debug.Log("TOOCLOSE");
             GenerateLevel();
             GenerateLevel();
             GenerateLevel();
