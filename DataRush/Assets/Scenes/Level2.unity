@@ -16839,6 +16839,7 @@ MonoBehaviour:
   playerMaterial: {fileID: 2100000, guid: e0a252e4385c1af49a8ddde2f381a213, type: 2}
   playerColor: {r: 0.37307048, g: 0.18316127, b: 0.7924528, a: 0}
   canGetHit: 1
+  isEndless: 0
   scoreText: {fileID: 663075666}
   gameOverPanel: {fileID: 663075667}
   finalScoreText: {fileID: 1320411768}
@@ -38067,10 +38068,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5439343606316631261, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -582.8
-      objectReference: {fileID: 0}
     - target: {fileID: 6433856700164163705, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_Name
       value: HUD
@@ -38182,14 +38179,6 @@ PrefabInstance:
     - target: {fileID: 7841897602093770126, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7914229996538150908, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -578.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 7960874582302501473, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -584.4
       objectReference: {fileID: 0}
     - target: {fileID: 8671548030754803021, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: Player
