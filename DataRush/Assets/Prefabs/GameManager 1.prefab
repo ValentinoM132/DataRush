@@ -48,6 +48,7 @@ MonoBehaviour:
   playerMaterial: {fileID: 2100000, guid: e0a252e4385c1af49a8ddde2f381a213, type: 2}
   playerColor: {r: 0.37307048, g: 0.18316127, b: 0.7924528, a: 0}
   canGetHit: 1
+  isEndless: 0
   scoreText: {fileID: 4073162867231349995}
   gameOverPanel: {fileID: 4897987578947605888}
   finalScoreText: {fileID: 8269833105102986832}
@@ -236,6 +237,18 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5439343606316631261, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5439343606316631261, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5439343606316631261, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 141.95435
+      objectReference: {fileID: 0}
+    - target: {fileID: 5439343606316631261, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -967.5
       objectReference: {fileID: 0}
@@ -358,6 +371,18 @@ PrefabInstance:
     - target: {fileID: 7841897602093770126, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7914229996538150908, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7914229996538150908, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7914229996538150908, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 141.95435
       objectReference: {fileID: 0}
     - target: {fileID: 7914229996538150908, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_AnchoredPosition.y

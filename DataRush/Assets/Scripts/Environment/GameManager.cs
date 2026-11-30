@@ -13,6 +13,7 @@ public class GameManager : MonoBehaviour
     public Material playerMaterial; // Reference to the player's material
     public Color playerColor;
     public bool canGetHit = true;
+    public bool isEndless = false;
     [Header("UI Connections")]
     public TextMeshProUGUI scoreText; // Reference to the UI Text component
     public GameObject gameOverPanel; // Reference to the Game Over UI panel
@@ -42,6 +43,7 @@ public class GameManager : MonoBehaviour
 
     private bool invulnPowerupActive = false;
     private float invulnPowerupDuration = 0f;
+    private bool endScreenActive = false;
     [SerializeField, Range(0.5f, 30f)] public float baseInvulnPowerupDuration = 10f;
 
     private bool blasterPowerupActive = false;
@@ -82,13 +84,16 @@ public class GameManager : MonoBehaviour
 
     private void Update()
     {
-        if (PlayerDead)
+        if (PlayerDead && !endScreenActive)
         {
             Time.timeScale = 0; // Pause the game
             InitializeLoseScreen(); // Set up Game Over UI
-            gameOverPanel.SetActive(true); // Show the Game Over UI panel
+            if (!isEndless)
+            {
+                gameOverPanel.SetActive(true); // Show the Game Over UI panel
+            }
             SoundManager.Instance.PlaySound("GameOver", .15f);
-            Debug.Log("Game Over!");
+            endScreenActive = true;
         }
         if (multPowerupActive) // mult powerup timer
         {
@@ -306,24 +311,52 @@ public class GameManager : MonoBehaviour
             highScoreText.text = " " + highScoreValue.ToString();
         }
         EndingScreen.SetActive(true);
+        endScreenActive = true;
     }
 
     public void InitializeLoseScreen()
     {
-        if (gameOverPanel.activeSelf) //don't repeat
+        if (gameOverPanel.activeSelf || EndingScreen.activeSelf) //don't repeat
         {
             return;
         }
 
-        loseFinalScoreText.text = " " + CurrentScore.ToString();
-        loseBlipCoinTotal.text = " " + blipCoinCount.ToString();
-        if (PlayerPrefs.HasKey(highScoreName))
+        if (isEndless) // if playing endless mode, getting a game over will still count your high score.
         {
-            loseHighScoreText.text = " " + PlayerPrefs.GetInt(highScoreName).ToString();
+            int highScoreValue = 0;
+            finalScoreText.text = " " + CurrentScore.ToString();
+            blipCoinTotal.text = " " + blipCoinCount.ToString();
+            if (PlayerPrefs.HasKey(highScoreName)) // Check if a high score has already been set for this level
+            {
+                highScoreValue = PlayerPrefs.GetInt(highScoreName);
+            }
+
+            if (CurrentScore > highScoreValue)
+            {
+                newBestText.SetActive(true);
+                highScoreText.text = " " + CurrentScore.ToString();
+                PlayerPrefs.SetInt(highScoreName, CurrentScore); // Store new high score
+            }
+            else
+            {
+                newBestText.SetActive(false);
+                highScoreText.text = " " + highScoreValue.ToString();
+            }
+            gameOverPanel.SetActive(false);
+            EndingScreen.SetActive(true);
         }
         else
         {
-            loseHighScoreText.text = " N/A";
+            loseFinalScoreText.text = " " + CurrentScore.ToString();
+            loseBlipCoinTotal.text = " " + blipCoinCount.ToString();
+            if (PlayerPrefs.HasKey(highScoreName))
+            {
+                loseHighScoreText.text = " " + PlayerPrefs.GetInt(highScoreName).ToString();
+            }
+            else
+            {
+                loseHighScoreText.text = " N/A";
+            }
         }
     }
 }

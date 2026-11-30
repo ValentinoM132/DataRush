@@ -14,6 +14,8 @@ public class UIManager : MonoBehaviour
     public AudioClip ThunderSound;
     public GameObject Camera;
     public TMP_Text versionNumber;
+    public Button endlessModeButton;
+    public TextMeshProUGUI endlessModeHighscore;
 
     [Header("HighScores")]
     public TextMeshProUGUI[] highScoreDisplays;
@@ -25,6 +27,11 @@ public class UIManager : MonoBehaviour
     private void Awake()
     {
         versionNumber.text = "v " + Application.version;
+
+        if (PlayerPrefs.HasKey("Level5")) // Lazy solution for checking if endless mode is unlocked: level 5 must have save data
+        {
+            PlayerPrefs.SetInt("EndlessUnlocked", 1);
+        }
     }
     public void StartGame(string sceneName)
     {
@@ -94,5 +101,19 @@ public class UIManager : MonoBehaviour
     public void UNLOCKALLLEVELS()
     {
         unlockAll = true;
+    }
+
+    public void DisplayEndlessMode()
+    {
+        if (PlayerPrefs.HasKey("EndlessUnlocked") || PlayerPrefs.HasKey("Endless") || unlockAll)
+        {
+            endlessModeButton.interactable = true;
+            endlessModeHighscore.text = "none";
+            if (PlayerPrefs.HasKey("Endless"))
+            {
+                endlessModeHighscore.text = PlayerPrefs.GetInt("Endless").ToString();
+                endlessModeHighscore.color = Color.gold;
+            }
+        }
     }
 }
