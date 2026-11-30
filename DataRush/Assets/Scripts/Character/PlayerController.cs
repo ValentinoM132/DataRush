@@ -39,7 +39,7 @@ public class PlayerController : MonoBehaviour
         {
             MoveTo(targetTransform.position);
         }
-        if (agent.remainingDistance <= agent.stoppingDistance && !agent.pathPending && targetTransform.CompareTag("End"))
+        if (agent.remainingDistance <= agent.stoppingDistance && !agent.pathPending && targetTransform.CompareTag("End") && agent.path != null)
         {
             EndLevel();
         }
