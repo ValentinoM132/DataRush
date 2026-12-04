@@ -58,8 +58,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1319147241003666387}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.14594257, y: 0.6639181, z: -0.13438654, w: -0.7210089}
-  m_LocalPosition: {x: 11.588342, y: 7.61, z: -0.94751453}
+  m_LocalRotation: {x: -0.00817135, y: 0.9792913, z: -0.19822259, w: -0.040369425}
+  m_LocalPosition: {x: -143.6647, y: -6.106311, z: 39.52681}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -844,7 +844,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: 31d97ef04e8fb6549bbf961ce4a40f6b, type: 3}
+  m_Actions: {fileID: 0}
   m_NotificationBehavior: 0
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
@@ -1120,6 +1120,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6039851568701991488, guid: abfee6d78d86ab44a80e56a29a0a0101, type: 3}
+      propertyPath: source
+      value: 
+      objectReference: {fileID: 5172826340474952611}
+    - target: {fileID: 6039851568701991488, guid: abfee6d78d86ab44a80e56a29a0a0101, type: 3}
+      propertyPath: pivotJoint
+      value: 
+      objectReference: {fileID: 3358344642325712835}
     - target: {fileID: 7846889850893173001, guid: abfee6d78d86ab44a80e56a29a0a0101, type: 3}
       propertyPath: m_Name
       value: TheCyberwolf_Shielded
@@ -1446,6 +1454,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   targetTransform: {fileID: 0}
+  agent: {fileID: 0}
   UITurnOff:
   - {fileID: 0}
   - {fileID: 0}
@@ -1520,13 +1529,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b60fb93214138e4d85850e0491df82a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BetterPlayerController
-  moveSpeed: 3.46
-  raycastShootOut: {fileID: 5568033620441826895}
-  turnSpeed: 20
-  raycastMinimum: 0.01
-  layerMask:
-    serializedVersion: 2
-    m_Bits: 128
   wallLayer:
     serializedVersion: 2
     m_Bits: 128
