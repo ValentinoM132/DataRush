@@ -14066,6 +14066,7 @@ MonoBehaviour:
   playerMaterial: {fileID: 2100000, guid: e0a252e4385c1af49a8ddde2f381a213, type: 2}
   playerColor: {r: 0, g: 0, b: 0, a: 0}
   canGetHit: 1
+  isEndless: 0
   scoreText: {fileID: 1836818306}
   gameOverPanel: {fileID: 1640282583}
   finalScoreText: {fileID: 282195768}
@@ -14095,9 +14096,9 @@ MonoBehaviour:
   - {fileID: 1882837452}
   - {fileID: 1882837454}
   Firewalls:
-  - {fileID: -6877820614830844790, guid: c39620ceede1b794db460750978c8d01, type: 3}
-  - {fileID: 8935857428104705336, guid: 2d797cc5322ed804c862467e35553567, type: 3}
-  - {fileID: -3744470206668486953, guid: 1b58c196d28ffc94eb3f1f4ac28f2ea8, type: 3}
+  - {fileID: 21300000, guid: a798b746e25feb64894d923324a51e11, type: 3}
+  - {fileID: 21300000, guid: 9b365d076b7da874cb18e1b33b1b3d09, type: 3}
+  - {fileID: 21300000, guid: 6cb7bcb51334ea94fbb70b6cbe226f49, type: 3}
   blipCoinCount: 0
 --- !u!4 &258091991
 Transform:
@@ -97436,6 +97437,34 @@ PrefabInstance:
     - target: {fileID: 8968466840208937035, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
       propertyPath: m_TagString
       value: Untagged
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.588342
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.61
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.94751453
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.7210089
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.14594257
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6639181
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.13438654
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

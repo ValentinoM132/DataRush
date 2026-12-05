@@ -44024,6 +44024,34 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Untagged
       objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.58833
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.61
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.9475136
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.72100896
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.14594254
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.663918
+      objectReference: {fileID: 0}
+    - target: {fileID: 9089697720356386249, guid: 777ec9f749e990b4fa81ccfdb70b3b70, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.13438651
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -65945,6 +65973,18 @@ PrefabInstance:
       propertyPath: loseFinalScoreText
       value: 
       objectReference: {fileID: 445869200}
+    - target: {fileID: 5209051381968766354, guid: 66e53238a74d3e84d8fc08b0faf72a62, type: 3}
+      propertyPath: 'Firewalls.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: a798b746e25feb64894d923324a51e11, type: 3}
+    - target: {fileID: 5209051381968766354, guid: 66e53238a74d3e84d8fc08b0faf72a62, type: 3}
+      propertyPath: 'Firewalls.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 9b365d076b7da874cb18e1b33b1b3d09, type: 3}
+    - target: {fileID: 5209051381968766354, guid: 66e53238a74d3e84d8fc08b0faf72a62, type: 3}
+      propertyPath: 'Firewalls.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 6cb7bcb51334ea94fbb70b6cbe226f49, type: 3}
     - target: {fileID: 5209051381968766354, guid: 66e53238a74d3e84d8fc08b0faf72a62, type: 3}
       propertyPath: 'durationBars.Array.data[0]'
       value: 

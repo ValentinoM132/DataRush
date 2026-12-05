@@ -24636,6 +24636,7 @@ MonoBehaviour:
   playerMaterial: {fileID: 2100000, guid: e0a252e4385c1af49a8ddde2f381a213, type: 2}
   playerColor: {r: 0, g: 0, b: 0, a: 0}
   canGetHit: 1
+  isEndless: 0
   scoreText: {fileID: 1104181137}
   gameOverPanel: {fileID: 1104181135}
   finalScoreText: {fileID: 1393615057}
@@ -24665,9 +24666,9 @@ MonoBehaviour:
   - {fileID: 1104181138}
   - {fileID: 1104181134}
   Firewalls:
-  - {fileID: -6877820614830844790, guid: c39620ceede1b794db460750978c8d01, type: 3}
-  - {fileID: 8935857428104705336, guid: 2d797cc5322ed804c862467e35553567, type: 3}
-  - {fileID: -3744470206668486953, guid: 1b58c196d28ffc94eb3f1f4ac28f2ea8, type: 3}
+  - {fileID: 21300000, guid: a798b746e25feb64894d923324a51e11, type: 3}
+  - {fileID: 21300000, guid: 9b365d076b7da874cb18e1b33b1b3d09, type: 3}
+  - {fileID: 21300000, guid: 6cb7bcb51334ea94fbb70b6cbe226f49, type: 3}
   blipCoinCount: 0
 --- !u!4 &258091991
 Transform:
@@ -103508,6 +103509,10 @@ PrefabInstance:
     - target: {fileID: 119332604441119331, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -0.00024414062
+      objectReference: {fileID: 0}
+    - target: {fileID: 3907216123078041088, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4161362417043085038, guid: ee9e3fa40bc04cc459699a0ad7d576d9, type: 3}
       propertyPath: m_IsActive
